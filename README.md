@@ -49,7 +49,7 @@ Getting FreelanceManage running locally or on a production server is incredibly 
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/your-username/FreelanceManage.git
+git clone https://github.com/aniketyadav2003/FreelanceManage.git
 cd FreelanceManage
 ```
 Move the directory into your server's root web folder (e.g., `C:\xampp\htdocs\FreelanceManage` or `/var/www/html/FreelanceManage`).
